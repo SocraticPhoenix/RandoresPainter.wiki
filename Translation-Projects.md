@@ -1,4 +1,4 @@
-Translation projects allow you to easily translate Randores from English into your language. The screen looks like so:
+Translation projects allow you to easily translate Randores from English into your language. The project screen looks like so:
 
 ![](http://i.imgur.com/kx5YtVB.png)
 
